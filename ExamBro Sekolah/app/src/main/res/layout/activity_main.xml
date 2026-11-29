@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/primary"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="APLIKASI UJIAN SEKOLAH"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mode Aman • Anti-Screenshot &amp; Kunci Layar"
+                android:textColor="#BFDBFE"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Lengkap Siswa *"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etNama"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Masukkan nama lengkap"
+            android:background="@android:drawable/edit_text"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nomor Ujian / NIS *"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etNomorUjian"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Contoh: 2026-001"
+            android:background="@android:drawable/edit_text"
+            android:inputType="text"
+            android:layout_marginBottom="14dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Pilih Mata Pelajaran *"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:textSize="13sp" />
+
+            <Button
+                android:id="@+id/btnRefresh"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="Muat Ulang"
+                android:textSize="11sp"
+                android:backgroundTint="#475569"
+                android:textColor="@color/white" />
+        </LinearLayout>
+
+        <Spinner
+            android:id="@+id/spinnerMapel"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@android:drawable/btn_dropdown"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvInfoUjian"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Memuat daftar ujian dari server..."
+            android:textSize="12sp"
+            android:textColor="#475569"
+            android:layout_marginBottom="14dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Token Ujian (Jika Diminta Pengawas)"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etToken"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Kosongkan jika tanpa token"
+            android:background="@android:drawable/edit_text"
+            android:inputType="textCapCharacters"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/btnMulai"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="MULAI UJIAN SEKARANG"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:backgroundTint="@color/primary"
+            android:textColor="@color/white" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Perhatian: Selama ujian berlangsung, layar akan dikunci. Dilarang screenshot atau keluar dari aplikasi. Pelanggaran akan tercatat otomatis di server pengawas."
+            android:textSize="11sp"
+            android:textColor="@color/danger"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
