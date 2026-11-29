@@ -25,10 +25,11 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build Debug APK
+        working-directory: "ExamBro Sekolah"
         run: gradle assembleDebug --no-daemon
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: Exambro-Sekolah-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: ExamBro Sekolah/app/build/outputs/apk/debug/app-debug.apk
